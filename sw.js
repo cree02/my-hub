@@ -1,4 +1,4 @@
-const CACHE = 'hub-v11';
+const CACHE = 'hub-v12';
 // Relative to this service worker's location (/my-hub/), so it works on a GitHub project page
 const PRECACHE = [
   './',
